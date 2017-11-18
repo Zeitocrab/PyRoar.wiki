@@ -56,7 +56,7 @@ Gets a _User_ object from an _Account_ object.
 ### message(text, destination): 
 **(_coroutine_)**
 
-Sends the message to the _User_, _Account_ or _Room_. Bear in mind you must have joined the room to send messages there. Also, your account must be autoconfirmed to speak in many rooms.
+Sends the message to the _User_, _Account_ or _Room_. Bear in mind you must have [joined the room](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#joinroomroom) to send messages there. Also, your account must be autoconfirmed to speak in many rooms.
 
 **Parameters:**
 * text - (_string_) The text to send.
