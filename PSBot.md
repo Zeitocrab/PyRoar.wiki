@@ -43,13 +43,34 @@ Connects to the PS! server assigned to the PSBot. This should always be executed
 
 ***
 
-### getUser(account): (_coroutine_)
+### getUser(account): 
+**(_coroutine_)**
 
-Gets a _User_ object from an _Account_ object. This is executed by the PSBot and must send and receive messages to the server, so it is a _coroutine_.
+Gets a _User_ object from an _Account_ object.
 
 **Parameters:**
 * account - (_Account_) The Account object to get the User object from.
 
 ***
 
+### message(text, destination): 
+**(_coroutine_)**
+
+Sends the message to the _User_, _Account_ or _Room_. Bear in mind you must have joined the room to send messages there. Also, your account must be autoconfirmed to speak in many rooms.
+
+**Parameters:**
+* text - (_string_) The text to send.
+* destination - (_Account_, _User_, or _Room) The destination the send the text.
+
+***
+
+### joinRoom(room): 
+**(_coroutine_)**
+
+Joins a PS! room.
+
+**Parameters:**
+* room - (_Room_) The room to join.
+
+***
 
