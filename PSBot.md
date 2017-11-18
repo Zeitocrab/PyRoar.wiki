@@ -14,7 +14,7 @@ The server passed into the class upon creation.
 
 ### account - (_Account_)
 
-The Account class the bot is logged in as. This will be _None_ until the **connect** method is executed.
+The Account class the bot is logged in as. This will be _None_ until the [connect](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#connectaccount) method is executed.
 
 ***
 
