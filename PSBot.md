@@ -60,11 +60,11 @@ Gets a _User_ object from an _Account_ object.
 ### message(text, destination): 
 **(_coroutine_)**
 
-Sends the message to the _User_, _Account_ or _Room_. Bear in mind you must have [joined the room](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#joinroomroom) to send messages there. Also, your account must be autoconfirmed to speak in many rooms.
+Sends the message to the _User_, _Account_ or [_Room_](https://github.com/Zeitocrab/PyRoar/wiki/Room#room). Note that you must have [joined the room](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#joinroomroom) to send messages there. Also, your account must be autoconfirmed to speak in many rooms.
 
 **Parameters:**
 * text - (_string_) The text to send.
-* destination - (_Account_, _User_, or _Room) The destination the send the text.
+* destination - (_Account_, _User_, or [_Room_](https://github.com/Zeitocrab/PyRoar/wiki/Room#room)) The destination the send the text.
 
 ***
 
@@ -74,7 +74,7 @@ Sends the message to the _User_, _Account_ or _Room_. Bear in mind you must have
 Joins a PS! room.
 
 **Parameters:**
-* room - (_Room_) The room to join.
+* room - ([_Room_](https://github.com/Zeitocrab/PyRoar/wiki/Room#room)) The room to join.
 
 ***
 
