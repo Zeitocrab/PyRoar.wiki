@@ -3,7 +3,7 @@
 ### connected
 (_boolean_)
 
-Whether the bot is connected to the [server](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#server---string-defaults-to-url) passed into the class.
+Whether the bot is connected to the [server](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#server) passed into the class.
 
 ***
 
