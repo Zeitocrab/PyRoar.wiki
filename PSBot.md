@@ -1,24 +1,28 @@
 # PSBot()
 ## Attributes:
-### connected - (_boolean_)
+### connected
+(_boolean_)
 
 Whether the bot is connected to the [server](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#server---string-defaults-to-url) passed into the class.
 
 ***
 
-### server - (_string_, defaults to URL)
+### server
+(_string_, defaults to URL)
 
 The server passed into the class upon creation.
 
 ***
 
-### account - (_Account_)
+### account
+(_Account_)
 
 The Account class the bot is logged in as. This will be _None_ until the [connect](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#connectaccount) method is executed.
 
 ***
 
-### note_cond - (_boolean_)
+### note_cond
+(_boolean_)
 
 If _True_, prints incoming messages from PS!; not recommended.
 
