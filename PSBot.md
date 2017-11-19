@@ -10,14 +10,14 @@ Whether the bot is connected to the [server](https://github.com/Zeitocrab/PyRoar
 ### server
 (_string_, defaults to URL)
 
-The server passed into the class upon creation.
+The url passed into the class upon creation.
 
 ***
 
 ### account
-(_Account_)
+([_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account))
 
-The Account class the bot is logged in as. This will be _None_ until the [connect](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#connectaccount) method is executed.
+The [_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account) class the bot is logged in as. This will be _None_ until the [connect](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#connectaccount) method is executed.
 
 ***
 
@@ -43,28 +43,28 @@ The initialisation function of the PSBot class.
 Connects to the PS! server assigned to the PSBot. This should always be executed at the end of the file.
 
 **Parameters:**
-* account - (_Account_) The Account object to log in as. Currently, this cannot be _None_.
+* account - ([_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account)) The [_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account) object to log in as. Currently, this cannot be _None_.
 
 ***
 
 ### getUser(account): 
 **(_coroutine_)**
 
-Gets a _User_ object from an _Account_ object.
+Gets a [_User_](https://github.com/Zeitocrab/PyRoar/wiki/User#user) object from an [_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account) object.
 
 **Parameters:**
-* account - (_Account_) The Account object to get the User object from.
+* account - ([_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account)) The [_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account) object to get the [_User_](https://github.com/Zeitocrab/PyRoar/wiki/User#user) object from.
 
 ***
 
 ### message(text, destination): 
 **(_coroutine_)**
 
-Sends the message to the _User_, _Account_ or [_Room_](https://github.com/Zeitocrab/PyRoar/wiki/Room#room). Note that you must have [joined the room](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#joinroomroom) to send messages there. Also, your account must be autoconfirmed to speak in many rooms.
+Sends the message to the [_User_](https://github.com/Zeitocrab/PyRoar/wiki/User#user), [_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account) or [_Room_](https://github.com/Zeitocrab/PyRoar/wiki/Room#room). Note that you must have [joined the room](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#joinroomroom) to send messages there. Also, your account must be autoconfirmed to speak in many rooms.
 
 **Parameters:**
 * text - (_string_) The text to send.
-* destination - (_Account_, _User_, or [_Room_](https://github.com/Zeitocrab/PyRoar/wiki/Room#room)) The destination the send the text.
+* destination - ([_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account), [_User_](https://github.com/Zeitocrab/PyRoar/wiki/User#user), or [_Room_](https://github.com/Zeitocrab/PyRoar/wiki/Room#room)) The destination the send the text.
 
 ***
 
