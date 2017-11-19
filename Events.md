@@ -1,3 +1,19 @@
+## Events:
+The bot will respond to input from the server it is connected to. These various inputs are applied as Events - for example, when it receives a private message, it will call `on_pm` with the message object as a parameter.
+
+Creating an event function is as simple as creating a function with the name of the Event id (e.g. `on_pm`), and the parameters as specified in the Event types below. Many Events contain shorthand parameters to make things easier. Events are _coroutines_: they require `async def` rather than `def`.
+
+These functions are identified as Events by putting a decorator above - `@bot.event`. This will let the PSBot know it is an event, so it will call the addEvent method.
+
+Example:
+```Python
+@bot.event
+async def on_pm(bot, message):
+    if message.author.username != bot.account.username:
+        await bot.message(message.text, message.author)
+```
+***
+## Event types:
 ### on_connect(self):
 Executed when the bot connects to the server.
 
