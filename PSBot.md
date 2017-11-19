@@ -50,11 +50,13 @@ Connects to the PS! server assigned to the PSBot. This should always be executed
 ### getUser(account): 
 **(_coroutine_)**
 
-Gets a [_User_](https://github.com/Zeitocrab/PyRoar/wiki/User#user) object from an [_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account) object.
+Gets a [_User_](https://github.com/Zeitocrab/PyRoar/wiki/User#user) object.
 
 **Parameters:**
 * account - ([_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account)) The [_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account) object to get the [_User_](https://github.com/Zeitocrab/PyRoar/wiki/User#user) object from.
 
+**Returns:**
+* [_User_](https://github.com/Zeitocrab/PyRoar/wiki/User#user) object obtained.
 ***
 
 ### message(text, destination): 
@@ -65,6 +67,9 @@ Sends the message to the [_User_](https://github.com/Zeitocrab/PyRoar/wiki/User#
 **Parameters:**
 * text - (_string_) The text to send.
 * destination - ([_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account), [_User_](https://github.com/Zeitocrab/PyRoar/wiki/User#user), or [_Room_](https://github.com/Zeitocrab/PyRoar/wiki/Room#room)) The destination the send the text.
+
+**Returns:**
+* _None_
 
 ***
 
@@ -77,4 +82,3 @@ Joins a PS! room.
 * room - ([_Room_](https://github.com/Zeitocrab/PyRoar/wiki/Room#room)) The room to join.
 
 ***
-
