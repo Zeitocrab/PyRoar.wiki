@@ -5,5 +5,6 @@ Objects
 * [Room](https://github.com/Zeitocrab/PyRoar/wiki/Room)
 ***
 Events
+* [on_connect](https://github.com/Zeitocrab/PyRoar/wiki/Events#on_connectself)
 ***
 Guide
