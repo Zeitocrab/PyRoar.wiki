@@ -10,5 +10,6 @@ Events
 * [on_ready](https://github.com/Zeitocrab/PyRoar/wiki/Events#on_readyself)
 * [on_pm](https://github.com/Zeitocrab/PyRoar/wiki/Events#on_pmself-message)
 * [on_chat](https://github.com/Zeitocrab/PyRoar/wiki/Events#on_chatself-message-rank)
+* [on_message_find](https://github.com/Zeitocrab/PyRoar/wiki/Events#on_message_findself-message-rank)
 ***
 Guide
