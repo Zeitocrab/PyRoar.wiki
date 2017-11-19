@@ -17,7 +17,7 @@ The url passed into the class upon creation.
 ### account
 ([_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account))
 
-The [_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account) class the bot is logged in as. This will be _None_ until the [connect](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#connectaccount) method is executed.
+The [_Account_](https://github.com/Zeitocrab/PyRoar/wiki/Account#account) class the bot is logged in as. This will be _None_ until the [**connect**](https://github.com/Zeitocrab/PyRoar/wiki/PSBot#connectaccount) method is executed.
 
 ***
 
