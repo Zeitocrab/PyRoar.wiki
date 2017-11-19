@@ -46,3 +46,10 @@ Executed when a chat message that is sent after the room join timestamp is sent 
 * message - (_Message_) The message received. Note that this contains the timestamp and the room.
 * rank - (_string_) Contains a string rank, e.g. `'@'`. This is shorthand for creating a _User_ object every time a command needs to be authenticated.
 ***
+### on_message_find(self, message, rank):
+Executed when a chat message is sent to the bot from one of the rooms it is in. This will not ignore old messages sent before the bot has joined the room - for this reason this Event is **not recommended for use** (99% of the time).
+
+**Parameters:**
+* message - (_Message_) The message received. Note that this contains the timestamp and the room.
+* rank - (_string_) Contains a string rank, e.g. `'@'`. This is shorthand for creating a _User_ object every time a command needs to be authenticated.
+***
