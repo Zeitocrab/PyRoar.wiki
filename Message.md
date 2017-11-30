@@ -1,6 +1,6 @@
 # Message()
 ## Attributes:
-### text
+### content
 (_string_)
 
 The content of the message.
@@ -13,7 +13,7 @@ The sender of the message.
 ### room
 (_Room_)
 
-The room the message is sent in. _None_ if PM.
+The room the message is sent in. __self.author__ if PM.
 ***
 ### timestamp
 (_string_)
