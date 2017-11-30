@@ -3,6 +3,7 @@ Objects
 * [User](https://github.com/Zeitocrab/PyRoar/wiki/User)
 * [Message](https://github.com/Zeitocrab/PyRoar/wiki/Message)
 * [Room](https://github.com/Zeitocrab/PyRoar/wiki/Room)
+* [Server](https://github.com/Zeitocrab/PyRoar/wiki/Server)
 ***
 Events
 * [on_connect](https://github.com/Zeitocrab/PyRoar/wiki/Events#on_connectself)
